@@ -21,9 +21,16 @@ export const skills: Skill[] =  [
     },
     { 
       name: "Power Automate", 
-      level: "INTERMEDIATE", 
+      level: "ADVANCED", 
       description: "Cloud flows, desktop flows, RPA automation, connectors", 
       icon: "powerautomate",
+      category: "Power Platform"
+    },
+    { 
+      name: "Copilot Studio", 
+      level: "ADVANCED", 
+      description: "Skills, Connectors, MCPs, Agent Orchestration, AI Governance & Grounding", 
+      icon: "copilotstudio",
       category: "Power Platform"
     },
     { 
