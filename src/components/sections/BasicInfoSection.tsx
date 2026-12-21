@@ -51,7 +51,7 @@ const BasicInfoSection = () => {
             <div>
               <label className="text-xs text-muted-foreground block mb-1">Experience</label>
               <div className="p-2 bg-muted/30 border border-border rounded text-sm">
-                Entry-level
+                Associate
               </div>
             </div>
 
