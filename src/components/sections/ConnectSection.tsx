@@ -3,6 +3,7 @@ import { timeline } from "@/data/timeline";
 import emailjs from "@emailjs/browser"
 import { useEffect, useRef, useState } from "react"
 import powerapps from "@/assets/powerapps.svg";
+import powerautomate from "@/assets/powerautomate.svg";
 import react from "@/assets/react.svg";
 import LinkedInIcon from "@/assets/linkedin.svg";
 import GitHubIcon from "@/assets/github.svg";
