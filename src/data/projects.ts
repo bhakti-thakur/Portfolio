@@ -9,6 +9,30 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "Sales Estimation Agent",
+    modified: "Dec '26",
+    description: [
+      "Developed a multi-agent sales estimation solution to automate sales requirement qualification, product discovery, pricing estimation, and customer-facing quote generation within Dynamics 365 Sales.",
+      "Built custom Copilot Studio skills, integrated Dataverse using native connectors and MCP, developed and deployed a custom TypeScript-based MCP server on Cloudflare Workers, and implemented agent-triggered Power Automate workflows, connected agents, and agent-to-agent delegation with human-in-the-loop approval integrated into existing Dynamics DOA processes.",
+      "Implemented end-to-end testing, governance, exception handling, reliability improvements, and deployment, including validation of CRM operations, workflow failures, and agent responses.",
+    ],
+    tags: [ "ai agent", "skills", "connectors", "mcp", "agent orchastration", "ai governance"],
+    color: "bg-destructive",
+    link: "",
+  },
+  {
+    name: "Automated Resource Scheduling",
+    modified: "Sept '26",
+    description: [
+      "Developed scalable resource-eligibility and availability logic to identify suitable service resources based on agreements, building locations, skills, working hours, and existing bookings.",
+      "Integrated and tested Microsoft’s resource availability search operation, with diagnostic runs identifying 30 eligible resources and 25 available time slots for further scheduling evaluation.",
+      "Extended resource selection beyond basic eligibility to account for scheduling constraints, supporting more informed booking decisions and reducing the risk of assigning unsuitable resources",
+    ],
+    tags: [ "custom api", "api integration", "scheduling" ,"c# plugins"],
+    color: "bg-primary",
+    link: "",
+  },
+  {
     name: "InsuraTrack: CRM Platform",
     modified: "Sept '25",
     description: [
