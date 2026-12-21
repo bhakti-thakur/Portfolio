@@ -1,6 +1,7 @@
 import { skills } from "@/data/skills";
 import PowerAppsIcon from "@/assets/powerapps.svg";
 import PowerAutomateIcon from "@/assets/powerautomate.svg";
+import CopilotStudioIcon from "@/assets/copilotstudio.svg";
 import PowerBiIcon from "@/assets/powerbi.svg";
 import ReactIcon from "@/assets/react.svg";
 import NextJsIcon from "@/assets/nextjs.svg";
@@ -19,6 +20,7 @@ const TechStackSection = () => {
   const iconMap: Record<string, string> = {
     "powerapps": PowerAppsIcon,
     "powerautomate": PowerAutomateIcon,
+    "copilotstudio": CopilotStudioIcon,
     "powerbi": PowerBiIcon,
     "react": ReactIcon,
     "nextjs": NextJsIcon,
