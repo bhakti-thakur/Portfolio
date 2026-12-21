@@ -60,7 +60,7 @@ const TechStackSection = () => {
               </div>
               <div className="flex justify-between text-sm">
                 <span className="text-muted-foreground">Experience</span>
-                <span className="font-medium">0-1 Years</span>
+                <span className="font-medium">1.5 Years</span>
               </div>
               <div className="flex justify-between text-sm">
                 <span className="text-muted-foreground">Main Technology</span>
