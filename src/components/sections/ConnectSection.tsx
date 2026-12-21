@@ -51,6 +51,7 @@ const ConnectSection = () => {
     linkedin: LinkedInIcon,
     github: GitHubIcon,
     powerapps: powerapps,
+    powerautomate: powerautomate,
     react: react,
   };
 
