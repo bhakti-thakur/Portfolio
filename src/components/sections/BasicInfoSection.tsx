@@ -64,7 +64,7 @@ const BasicInfoSection = () => {
           <div className="power-card p-4">
             <h3 className="power-section-title mb-4">PROFILE SUMMARY</h3>
             <p className="text-sm text-foreground leading-relaxed">
-              Entry-level Dynamics 365 & Power Platform Developer with hands-on experience delivering business-focused CRM and automation solutions using Microsoft Dynamics 365 CE, Power Apps, Power Automate, and Dataverse. Proven ability to customize CRM systems using JavaScript, design model-driven applications, and automate workflows to reduce manual effort. Strong foundation in full-stack development, enabling seamless integration between Power Platform solutions and custom web applications.
+              Dynamics 365 CE &PowerPlatform Technical Consultant with hands-on experience developing enterprise applications using Dataverse, Model-driven Power Apps, Power Automate, JavaScript and C# plugins. Experienced in business workflows, financial automation, resource scheduling, CRM customisation and solution ALM, with growing expertise in Copilot Studio and Azure integrations.
             </p>
           </div>
 
@@ -121,7 +121,7 @@ const BasicInfoSection = () => {
                   <rect x="3" y="4" width="18" height="12" rx="2" />
                   <path d="M2 20h20" />
                 </svg>
-                <span>0-1 years</span>
+                <span>1.5 years</span>
               </div>
               
 
