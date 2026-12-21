@@ -64,7 +64,7 @@ const BasicInfoSection = () => {
           <div className="power-card p-4">
             <h3 className="power-section-title mb-4">PROFILE SUMMARY</h3>
             <p className="text-sm text-foreground leading-relaxed">
-              Dynamics 365 CE &PowerPlatform Technical Consultant with hands-on experience developing enterprise applications using Dataverse, Model-driven Power Apps, Power Automate, JavaScript and C# plugins. Experienced in business workflows, financial automation, resource scheduling, CRM customisation and solution ALM, with growing expertise in Copilot Studio and Azure integrations.
+              Dynamics 365 CE & PowerPlatform Technical Consultant with hands-on experience developing enterprise applications using Dataverse, Model-driven Power Apps, Power Automate, JavaScript and C# plugins. Experienced in business workflows, financial automation, resource scheduling, CRM customisation and solution ALM, with growing expertise in Copilot Studio and Azure integrations.
             </p>
           </div>
 
