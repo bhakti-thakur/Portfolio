@@ -18,7 +18,7 @@ export const projects: Project[] = [
     ],
     tags: [ "ai agent", "skills", "connectors", "mcp", "agent orchastration", "ai governance"],
     color: "bg-destructive",
-    link: "",
+    link: "https://app.notion.com/p/Project-Dynamics-365-AI-Sales-Estimation-Quote-Automation-42996a2c5b3980e5a48dd22e31d29e51?source=copy_link",
   },
   {
     name: "Automated Resource Scheduling",
